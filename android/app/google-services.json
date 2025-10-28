@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "866989227297",
+    "project_id": "anime-c05eb",
+    "storage_bucket": "anime-c05eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866989227297:android:bd57b2fa037d16f12ad260",
+        "android_client_info": {
+          "package_name": "com.shukur.atomic"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "866989227297-m7khh7ruepb1i0tcj32rkedeso6p7q5q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0RYkUC4iQ0s_7OdkcMreWJLnq-E-tRhA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "866989227297-m7khh7ruepb1i0tcj32rkedeso6p7q5q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
